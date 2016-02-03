@@ -1,7 +1,7 @@
 Version 5 Roadmap
 
 ### Backwards-incompatible changes
-* Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids. This removes a lot of code duplication between Grid and VirtualScroll but comes with the cost of making :width a required attribute for both FlexTable and VirtualScroll. (See PR [#79](/bvaughn/react-virtualized/pull/79))
+* Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids. This removes a lot of code duplication between Grid and VirtualScroll but comes with the cost of making `width` a required attribute for both FlexTable and VirtualScroll. (See PR [#79](/bvaughn/react-virtualized/pull/79))
 
 ### Under consideration
 * HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
