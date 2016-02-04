@@ -3,6 +3,7 @@ Version 5 roadmap (work in progress as PR [#79](/bvaughn/react-virtualized/pull/
 ### Backwards-incompatible changes
 * Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids. This removes a lot of code duplication between Grid and VirtualScroll but comes with the cost of making `width` a required attribute for both FlexTable and VirtualScroll.
 * Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
+* Replace UMD release in favor of CommonJS.
 
 ### Under consideration
 * HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
