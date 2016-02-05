@@ -1,4 +1,4 @@
-Version 5 roadmap (work in progress as PR [#79](/bvaughn/react-virtualized/pull/79)).
+This describes my tentative plans fro the version 5 roadmap (currently in progress as PR [#79](/bvaughn/react-virtualized/pull/79)). I'd welcome input from the community so please feel free to weigh in if you think certain features should (or should not) be included in the next upcoming major release.
 
 ### Backwards-incompatible changes
 * Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids. This removes a lot of code duplication between Grid and VirtualScroll but comes with the cost of making `width` a required attribute for both FlexTable and VirtualScroll.
