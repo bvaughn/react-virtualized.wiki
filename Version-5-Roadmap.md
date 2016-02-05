@@ -4,6 +4,7 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
 * Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids.
  * **Pro**: Removes a lot of code duplication between Grid and VirtualScroll.
  * **Con**: Makes `width` a required attribute for both FlexTable and VirtualScroll. This can be mitigated somewhat using the `AutoScroll` HOC in width-only mode.
+* Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
 * Replace UMD release in favor of CommonJS.
 
 ### Backwards-compatible changes
