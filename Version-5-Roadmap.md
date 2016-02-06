@@ -1,18 +1,18 @@
 This describes my tentative plans for the version 5 roadmap (currently in progress as PR [#79](/bvaughn/react-virtualized/pull/79)). I welcome input from the community so please feel free to comment if you think certain features should (or should not) be included in the next upcoming major release.
 
 ### Backwards-incompatible changes
-* Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids.
+- [x] Refactored FlexTable and VirtualScroll to be HOCs that wrap internal Grids.
  * **Pro**: Removes a lot of code duplication between Grid and VirtualScroll.
  * **Con**: Makes `width` a required attribute for both FlexTable and VirtualScroll. This can be mitigated somewhat using the `AutoScroll` HOC in width-only mode.
-* Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
-* Drop UMD release in favor of CommonJS. Check out [redux 3.3 rollup-friendly release](https://github.com/rackt/redux/releases/tag/v3.3.0) or [react-native deferred-loading modules](https://github.com/facebook/react-native/blob/a3085464f6ea36fc6b53cd0c711c048ffb1516f9/Libraries/react-native/react-native.js).
+- [x] Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
 
 ### Backwards-compatible changes
-* HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
+- [x] Add ES6 module and `jsnext:main` target to enable tree-shaking support.
+- [ ] HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
  * This could be used to replace `FlexTable` headers/body.
-* Create a HOC for scroll-syncing any collection of virtualized components along horizontal, vertical, or both axes.
+- [ ] Create a HOC for scroll-syncing any collection of virtualized components along horizontal, vertical, or both axes.
 
 ### Under consideration
-* Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
-* Create a HOC that adjusts available width based on whether scrollbars are present in another component (see #80)
-* Update `AutoSizer`, `InfiniteScroller`, and other HOCs to be composable in either order.
+- [ ] Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
+- [ ] Create a HOC that adjusts available width based on whether scrollbars are present in another component (see #80)
+- [ ] Update `AutoSizer`, `InfiniteScroller`, and other HOCs to be composable in either order.
