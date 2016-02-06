@@ -5,7 +5,7 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
  * **Pro**: Removes a lot of code duplication between Grid and VirtualScroll.
  * **Con**: Makes `width` a required attribute for both FlexTable and VirtualScroll. This can be mitigated somewhat using the `AutoScroll` HOC in width-only mode.
 * Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
-* Replace UMD release in favor of CommonJS.
+* Drop UMD release in favor of CommonJS. Check out [redux 3.3 rollup-friendly release](https://github.com/rackt/redux/releases/tag/v3.3.0) or [react-native deferred-loading modules](https://github.com/facebook/react-native/blob/a3085464f6ea36fc6b53cd0c711c048ffb1516f9/Libraries/react-native/react-native.js).
 
 ### Backwards-compatible changes
 * HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
