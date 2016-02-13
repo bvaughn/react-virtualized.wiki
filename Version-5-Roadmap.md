@@ -5,7 +5,7 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
  * **Pro**: Removes a lot of code duplication between Grid and VirtualScroll.
  * **Con**: Makes `width` a required attribute for both FlexTable and VirtualScroll. This can be mitigated somewhat using the `AutoScroll` HOC in width-only mode.
 - [x] Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
-- [ ] Remove `horizontalPadding` and `verticalPadding` properties from `FlexTable`. These properties are redundant; they can be controlled via the injected `width` and `height`.
+- [x] Remove `horizontalPadding` and `verticalPadding` properties from `FlexTable`. These properties are redundant; they can be controlled via the injected `width` and `height`.
 
 ### Backwards-compatible changes
 - [x] Add ES6 module and `jsnext:main` target to enable tree-shaking support.
