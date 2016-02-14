@@ -6,6 +6,7 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
  * **Con**: Makes `width` a required attribute for both FlexTable and VirtualScroll. This can be mitigated somewhat using the `AutoScroll` HOC in width-only mode.
 - [x] Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
 - [x] Remove `horizontalPadding` and `verticalPadding` properties from `FlexTable`. These properties are redundant; they can be controlled via the injected `width` and `height`.
+- [x] Refactor `InfiniteScroller` to be more easily composable with other HOCs like `AutoSizer` and the new `ScrollSync`.
 
 ### Backwards-compatible changes
 - [x] Add ES6 module and `jsnext:main` target to enable tree-shaking support.
@@ -18,4 +19,3 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
 ### Under consideration
 - [ ] Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
 - [ ] Create a HOC that adjusts available width based on whether scrollbars are present in another component (see #80)
-- [ ] Update `AutoSizer`, `InfiniteScroller`, and other HOCs to be composable in either order.
