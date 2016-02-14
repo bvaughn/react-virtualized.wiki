@@ -11,9 +11,9 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
 - [x] Add ES6 module and `jsnext:main` target to enable tree-shaking support.
 - [x] Update `onScroll` property to specific total scrollable area (so offsets can be converted into percentages).
 - [x] Replace `top` / `left` positioning with `transform: translate()`.
+- [x] Create `ScrollSync` HOC for synchronizing scrolling between two or more virtualized components.
 - [ ] HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
  * This could be used to replace `FlexTable` headers/body.
-- [ ] Create a HOC for scroll-syncing any collection of virtualized components along horizontal, vertical, or both axes.
 
 ### Under consideration
 - [ ] Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
