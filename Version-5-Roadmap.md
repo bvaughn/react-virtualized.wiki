@@ -7,6 +7,7 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
 - [x] Change globally exported library name (for use with vanilla `<script>` tags) to `window.ReactVirtualized` instead of `window["react-virtualized"]` (see [issue #86](/bvaughn/react-virtualized/issues/86)).
 - [x] Remove `horizontalPadding` and `verticalPadding` properties from `FlexTable`. These properties are redundant; they can be controlled via the injected `width` and `height`.
 - [x] Refactor `InfiniteScroller` to be more easily composable with other HOCs like `AutoSizer` and the new `ScrollSync`.
+- [x] `AutoSizer` no longer accepts a `className` property or uses the global 'AutoSizer' class.
 
 ### Backwards-compatible changes
 - [x] Add ES6 module and `jsnext:main` target to enable tree-shaking support.
