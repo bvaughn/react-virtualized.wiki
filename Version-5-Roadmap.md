@@ -14,9 +14,8 @@ This describes my tentative plans for the version 5 roadmap (currently in progre
 - [x] Update `onScroll` property to specific total scrollable area (so offsets can be converted into percentages).
 - [x] Replace `top` / `left` positioning with `transform: translate()`.
 - [x] Create `ScrollSync` HOC for synchronizing scrolling between two or more virtualized components.
+
+### Upcoming minor features
 - [ ] HOC to wrap a Grid and convert column width, flex-grow, and flex-shrink properties into concrete numbers.
  * This could be used to replace `FlexTable` headers/body.
-
-### Under consideration
-- [ ] Create "interface" for virtualized public API methods and callback-properties (to simplify composing HOCs).
 - [ ] Create a HOC that adjusts available width based on whether scrollbars are present in another component (see #80)
