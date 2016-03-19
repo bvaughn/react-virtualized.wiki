@@ -31,3 +31,6 @@ This describes my plans for the version 6 roadmap (currently in progress as PR [
  * `FlexTable`: `scrollToRow` (use `scrollToIndex` prop instead), `setScrollTop` (use `scrollTop` prop instead)
  * `Grid`: `scrollToCell` (use `scrollToColumn` and `scrollToRow` props instead), `setScrollPosition` (use `scrollLeft` and `scrollTop` props instead)
  * `VirtualScroll`: `scrollToRow` (use `scrollToIndex` prop instead), `setScrollTop` (use `scrollTop` prop instead)
+
+### Backwards-compatible changes
+* Switch from `react-pure-render` to [`shallowCompare`](https://facebook.github.io/react/docs/shallow-compare.html).
