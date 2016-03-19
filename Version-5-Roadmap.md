@@ -1,3 +1,5 @@
+[![Status: Released](https://img.shields.io/badge/status-released-green.svg)](https://github.com/bvaughn/react-virtualized/blob/master/CHANGELOG.md#500)
+
 This describes my tentative plans for the version 5 roadmap (currently in progress as PR [#79](/bvaughn/react-virtualized/pull/79)). I welcome input from the community so please feel free to comment if you think certain features should (or should not) be included in the next upcoming major release.
 
 ### Backwards-incompatible changes
