@@ -33,4 +33,4 @@ This describes my plans for the version 6 roadmap (currently in progress as PR [
  * `VirtualScroll`: `scrollToRow` (use `scrollToIndex` prop instead), `setScrollTop` (use `scrollTop` prop instead)
 
 ### Backwards-compatible changes
-* Switch from `react-pure-render` to [`shallowCompare`](https://facebook.github.io/react/docs/shallow-compare.html).
+- [x] Replaced `react-pure-render` with [`shallowCompare`](https://facebook.github.io/react/docs/shallow-compare.html).
