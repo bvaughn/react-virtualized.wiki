@@ -1,6 +1,7 @@
 This describes my plans for the version 6 roadmap (currently in progress as PR [#159](/bvaughn/react-virtualized/pull/159)). I welcome input from the community so please feel free to comment if you think certain features should (or should not) be included in the next upcoming major release.
 
 ### Backwards-incompatible changes
+- [ ] Drop UMD support; support CommonJS, ES6, and var/global (for `<script>` tag usage) only.
 - [x] Refactored `Grid` to remove arrow-key scroll-snapping. Instead this feature is implemented in a HOC, `ArrowKeyStepper`. The upgrade path from React 5.x to 6.x if you want to maintain arrow-key navigation behavior is as follows:
 
 ```js
