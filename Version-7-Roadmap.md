@@ -1,21 +1,47 @@
 This describes my plans for react-virtualized version 7.
 I welcome input from the community so please feel free to comment if you think certain features should (or should not) be included in the next upcoming major release.
-I plan to provide codemods to make the transition from 6.x to 7.x simpler.
+I plan to provide [jscodeshift](https://github.com/facebook/jscodeshift) mods to make the transition from 6.x to 7.x simpler.
 Doing this enables me to make a changes I've _wanted_ to make for a while but didn't for fear of causing too much churn for library users.
 
 #### Clean up property names
-Some of the component property names are confusing.
-Since this project started as a drop-in replacement for fixed-data-table, I mimicked their property names.
-I find them awkward though.
+This project started as a drop-in replacement for fixed-data-table so I mimicked their property names.
+I find a few of them awkward though so I plan to clean them up in the next release.
+Here's a list of the ones I intend to change:
 
 | Components | Old Name | New Name |
 |:---|:---|:---|
-| Grid | columnsCount | columnCount |
+| ArrowKeyStepper , Grid | columnsCount | columnCount |
 | Grid | overscanColumnsCount | overscanColumnCount |
 | FlexTable, Grid, VirtualScroll | overscanRowsCount | overscanRowCount |
 | Collection, Grid | renderCell | cellRenderer |
 | Grid | renderCellGroup | cellGroupRenderer |
 | Grid | renderCellRanges | cellRangeRenderer |
-| FlexTable, Grid, VirtualScroll | rowsCount | rowCount |
+| ArrowKeyStepper, FlexTable, Grid, InfiniteLoader, VirtualScroll | rowsCount | rowCount |
 
-#### Use named function parameters
+#### Use named function arguments
+Named function arguments are often simpler and more future-proof than the more traditional approach.
+Over time I've trended more towards using these (eg. `onSectionRendered`, `onScroll`, etc) but a few of the originals (those based on fixed-data-table) don't follow this pattern.
+This makes it harder to update them (eg. to add a new parameter) and it makes them more confusing to use (eg. which order do the params appear in? What if I only care about the first and last param?).
+Here's a list of the ones I intend to change:
+
+| Components | Property | Old Signature | New Signature |
+|:---|:---|:---|:---|
+| Collection | onSectionRendered | `(indices: Array<number>): void` | `({ indices: Array<number> }): void` |
+| Collection | cellRenderer | `(index: number): node` | `({ index: number }): element` |
+| Collection | cellSizeAndPositionGetter | `(index: number): { height: number, width: number, x: number, y: number }` | `({ index: number }): { height: number, width: number, x: number, y: number }` |
+| FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ dataKey: string, rowData: any, columnData: any }): node` |
+| FlexColumn | cellRenderer | `(cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any }): node` |
+| FlexTable | onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
+| FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
+| FlexTable | rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
+| FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
+| FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ dataKey: string, sortDirection: SortDirection }): void` |
+| Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
+| Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
+| VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): element` |
+
+Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
+I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
