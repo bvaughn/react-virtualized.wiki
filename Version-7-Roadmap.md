@@ -3,6 +3,8 @@ I welcome input from the community so please feel free to comment if you think c
 I plan to provide [jscodeshift](https://github.com/facebook/jscodeshift) mods to make the transition from 6.x to 7.x simpler.
 Doing this enables me to make a changes I've _wanted_ to make for a while but didn't for fear of causing too much churn for library users.
 
+## Backwards incompatible changes
+
 #### Clean up property names
 This project started as a drop-in replacement for fixed-data-table so I mimicked their property names.
 I find a few of them awkward though so I plan to clean them up in the next release.
@@ -47,5 +49,10 @@ Note that I'm on the fence about changing a few of the methods that accept only 
 I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
 
 #### More flexible styles (theming)
-There's some ongoing discussion on issues like #197 and #204 regarding the limitations of react-virtualized's current approach to supporting custom styles.
+There's some ongoing discussion on issues like [#197]((https://github.com/bvaughn/react-virtualized/issues/197) and [#204](https://github.com/bvaughn/react-virtualized/issues/204) regarding the limitations of react-virtualized's current approach to supporting custom styles.
 This is still a work-in-progress but I'll update this section with a proposal once a direction has been settled on.
+
+## Backwards compatible changes
+
+#### Support just-in-time calculated cell sizes
+Relates to issue [#149](https://github.com/bvaughn/react-virtualized/issues/149) and ongoing discussion in the Gitter channel. More information coming soon.
