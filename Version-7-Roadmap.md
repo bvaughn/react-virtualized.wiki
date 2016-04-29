@@ -16,7 +16,6 @@ Here's a list of the ones I intend to change:
 | Grid | overscanColumnsCount | overscanColumnCount |
 | FlexTable, Grid, VirtualScroll | overscanRowsCount | overscanRowCount |
 | Collection, Grid | renderCell | cellRenderer |
-| Grid | renderCellGroup | cellGroupRenderer |
 | Grid | renderCellRanges | cellRangeRenderer |
 | ArrowKeyStepper, FlexTable, Grid, InfiniteLoader, VirtualScroll | rowsCount | rowCount |
 
