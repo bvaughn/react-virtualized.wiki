@@ -38,11 +38,11 @@ Here's a list of the ones I intend to change:
 |  | FlexTable | onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
 |  | FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
 |  | FlexTable | rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
-|  | FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
-|  | FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
-|  | FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ dataKey: string, sortDirection: SortDirection }): void` |
+| ✓ | FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
+| ✓ | FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| ✓ | FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ dataKey: string, sortDirection: SortDirection }): void` |
 |  | Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
-|  | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| ✓ | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
 | ✓ | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): node` |
