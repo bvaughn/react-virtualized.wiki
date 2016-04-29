@@ -1,7 +1,8 @@
 [![Circle CI badge](https://img.shields.io/circleci/project/bvaughn/react-virtualized/version-7.svg?style=flat)](https://circleci.com/gh/bvaughn/react-virtualized/tree/version-7)
 
 This describes my plans for react-virtualized version 7 (currently in progress as PR [#206](/bvaughn/react-virtualized/pull/206)).
-I welcome input from the community so please feel free to comment if you think certain features should (or should not) be included in the next upcoming major release.
+I welcome input from the community so please feel free to comment on the PR if you think certain features should (or should not) be included in the next upcoming major release.
+
 I plan to provide [jscodeshift](https://github.com/facebook/jscodeshift) mods to make the transition from 6.x to 7.x simpler.
 Doing this enables me to make a changes I've _wanted_ to make for a while but didn't for fear of causing too much churn for library users.
 
