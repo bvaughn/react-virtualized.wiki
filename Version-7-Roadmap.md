@@ -33,7 +33,7 @@ Here's a list of the ones I intend to change:
 | ✓ | Collection | onSectionRendered | `(indices: Array<number>): void` | `({ indices: Array<number> }): void` |
 | ✓ | Collection | cellRenderer | `(index: number): node` | `({ index: number }): node` |
 | ✓ | Collection | cellSizeAndPositionGetter | `(index: number): { height: number, width: number, x: number, y: number }` | `({ index: number }): { height: number, width: number, x: number, y: number }` |
-| ✓ | FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ columnData: any, dataKey: string, rowData: any }): node` |
+| ✓ | FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ columnData: any, dataKey: string, rowData: any }): any` |
 | ✓ | FlexColumn | cellRenderer | `(cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, columnData: any, dataKey: string, rowData: any, rowIndex: number }): node` |
 | ✓ | FlexTable | onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
 | ✓ | FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
