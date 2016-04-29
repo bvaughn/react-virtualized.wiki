@@ -36,8 +36,8 @@ Here's a list of the ones I intend to change:
 | ✓ | FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ dataKey: string, rowData: any, columnData: any }): node` |
 |  | FlexColumn | cellRenderer | `(cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any }): node` |
 |  | FlexTable | onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
-|  | FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
-|  | FlexTable | rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
+| ✓ | FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
+| ✓ | FlexTable | rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
 | ✓ | FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
 | ✓ | FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ sortBy: string, sortDirection: SortDirection }): void` |
