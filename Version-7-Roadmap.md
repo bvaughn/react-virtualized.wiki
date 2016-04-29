@@ -26,26 +26,57 @@ Here's a list of the ones I intend to change:
 Named function arguments are often simpler and more future-proof than the more traditional approach.
 Over time I've trended more towards using these (eg. `onSectionRendered`, `onScroll`, etc) but a few of the originals (those based on fixed-data-table) don't follow this pattern.
 This makes it harder to update them (eg. to add a new parameter) and it makes them more confusing to use (eg. which order do the params appear in? What if I only care about the first and last param?).
+
 Here's a list of the ones I intend to change:
 
-| Status | Components | Property | Old Signature | New Signature |
-|:---|:---|:---|:---|:---|
-| ✓ | Collection | onSectionRendered | `(indices: Array<number>): void` | `({ indices: Array<number> }): void` |
-| ✓ | Collection | cellRenderer | `(index: number): node` | `({ index: number }): node` |
-| ✓ | Collection | cellSizeAndPositionGetter | `(index: number): { height: number, width: number, x: number, y: number }` | `({ index: number }): { height: number, width: number, x: number, y: number }` |
-| ✓ | FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ columnData: any, dataKey: string, rowData: any }): any` |
-| ✓ | FlexColumn | cellRenderer | `(cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, columnData: any, dataKey: string, rowData: any, rowIndex: number }): node` |
-| ✓ | FlexTable | onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
-| ✓ | FlexTable | onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
-| ✓ | FlexTable | rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
-| ✓ | FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
-| ✓ | FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
-| ✓ | FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ sortBy: string, sortDirection: SortDirection }): void` |
-| ✓ | Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
-| ✓ | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
-| ✓ | InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
-| ✓ | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
-| ✓ | VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): node` |
+- [x] `Collection.onSectionRendered`
+  * from: `(indices: Array<number>): void`
+  * fo: `({ indices: Array<number> }): void`
+- [x] `Collection.cellRenderer`
+  * from: `(index: number): node`
+  * fo: `({ index: number }): node`
+- [x] `Collection.cellSizeAndPositionGetter`
+  * from: `(index: number): { height: number, width: number, x: number, y: number }`
+  * to: `({ index: number }): { height: number, width: number, x: number, y: number }`
+- [x] `FlexColumn.cellDataGetter`
+  * from: `(dataKey: string, rowData: any, columnData: any): any`
+  * to: `({ columnData: any, dataKey: string, rowData: any }): any`
+- [x] `FlexColumn.cellRenderer`
+  * from: `(cellData: any, dataKey: string, rowData: any, rowIndex: number, columnData: any): element`
+  * to: `({ cellData: any, columnData: any, dataKey: string, rowData: any, rowIndex: number }): node`
+- [x] `FlexTable.onHeaderClick`
+  * from: `(dataKey: string, columnData: any): void`
+  * to: `({ dataKey: string, columnData: any }): void`
+- [x] `FlexTable.onRowClick`
+  * from: `(rowIndex: number): void`
+  * to: `({ index: number }): void`
+- [x] `FlexTable.rowClassName`
+  * from: `(rowIndex: number): string`
+  * to: `({ index: number }): string`
+- [x] `FlexTable.rowGetter`
+  * from: `(index: int): any`
+  * to: `({ index: int }): any`
+- [x] `FlexTable.rowHeight`
+  * from: `(index: number): number`
+  * to: `({ index: number }): number`
+- [x] `FlexTable.sort`
+  * from: `(sortBy: string, sortDirection: SortDirection): void`
+  * to: `({ sortBy: string, sortDirection: SortDirection }): void`
+- [x] `Grid.columnWidth`
+  * from: `(index: number): number`
+  * to: `({ index: number }): number`
+- [x] `Grid.rowHeight`
+  * from: `(index: number): number`
+  * to: `({ index: number }): number`
+- [x] `InfiniteLoader.isRowLoaded`
+  * from: `(index: number): boolean`
+  * to: `({ index: number }): boolean`
+- [x] `VirtualScroll.rowHeight`
+  * from: `(index: number): number`
+  * to: `({ index: number }): number`
+- [x] `VirtualScroll.rowRenderer`
+  * from: `(index: number): node`
+  * to: `({ index: number }): node`
 
 Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
 I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
