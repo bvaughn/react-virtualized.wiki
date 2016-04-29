@@ -30,7 +30,7 @@ Here's a list of the ones I intend to change:
 | Status | Components | Property | Old Signature | New Signature |
 |:---|:---|:---|:---|:---|
 | ✓ | Collection | onSectionRendered | `(indices: Array<number>): void` | `({ indices: Array<number> }): void` |
-| ✓ | Collection | cellRenderer | `(index: number): node` | `({ index: number }): element` |
+| ✓ | Collection | cellRenderer | `(index: number): node` | `({ index: number }): node` |
 | ✓ | Collection | cellSizeAndPositionGetter | `(index: number): { height: number, width: number, x: number, y: number }` | `({ index: number }): { height: number, width: number, x: number, y: number }` |
 | ✓ | FlexColumn | cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ dataKey: string, rowData: any, columnData: any }): node` |
 |  | FlexColumn | cellRenderer | `(cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, cellDataKey: string, rowData: any, rowIndex: number, columnData: any }): node` |
@@ -44,7 +44,7 @@ Here's a list of the ones I intend to change:
 |  | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
 |  | InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
 |  | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
-|  | VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): element` |
+|  | VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): node` |
 
 Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
 I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
