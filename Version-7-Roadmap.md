@@ -52,7 +52,7 @@ Note that I'm on the fence about changing a few of the methods that accept only 
 I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
 
 #### More flexible styles (theming)
-There's some ongoing discussion on issues like [#197]((https://github.com/bvaughn/react-virtualized/issues/197) and [#204](https://github.com/bvaughn/react-virtualized/issues/204) regarding the limitations of react-virtualized's current approach to supporting custom styles.
+There's some ongoing discussion on issues like [#197](https://github.com/bvaughn/react-virtualized/issues/197) and [#204](https://github.com/bvaughn/react-virtualized/issues/204) regarding the limitations of react-virtualized's current approach to supporting custom styles.
 This is still a work-in-progress but I'll update this section with a proposal once a direction has been settled on.
 
 ## Backwards compatible changes
