@@ -43,7 +43,7 @@ Here's a list of the ones I intend to change:
 |  | Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
 |  | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
 |  | InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
-|  | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
+| ✓ | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | VirtualScroll | rowRenderer | `(index: number): node` | `({ index: number }): node` |
 
 Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
