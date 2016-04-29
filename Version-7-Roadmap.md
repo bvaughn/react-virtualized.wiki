@@ -41,7 +41,7 @@ Here's a list of the ones I intend to change:
 | ✓ | FlexTable | rowGetter | `(index: int): any` | `({ index: int }): any` |
 | ✓ | FlexTable | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | FlexTable | sort | `(dataKey: string, sortDirection: SortDirection): void` | `({ sortBy: string, sortDirection: SortDirection }): void` |
-|  | Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
+| ✓ | Grid | columnWidth | `(index: number): number` | `({ index: number }): number` |
 | ✓ | Grid | rowHeight | `(index: number): number` | `({ index: number }): number` |
 | ✓ | InfiniteLoader | isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
 | ✓ | VirtualScroll | rowHeight | `(index: number): number` | `({ index: number }): number` |
