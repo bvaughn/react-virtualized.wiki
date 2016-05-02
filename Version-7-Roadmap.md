@@ -57,5 +57,8 @@ This is still a work-in-progress but I'll update this section with a proposal on
 
 ## Backwards compatible changes
 
+#### Defer cell measurement until necessary
+In version <= 6 of react-virtualized, the `Grid` component pre-measures and caches sizes for all columns and rows. We can avoid that by estimating cell sizes for portions of the `Grid` that have not yet been rendered. This change should enable more performant implementation of just-in-time calculated sizes (see below).
+
 #### Support just-in-time calculated cell sizes
 Relates to issue [#149](https://github.com/bvaughn/react-virtualized/issues/149) and ongoing discussion in the Gitter channel. More information coming soon.
