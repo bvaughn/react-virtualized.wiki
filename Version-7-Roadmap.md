@@ -62,4 +62,4 @@ This is still a work-in-progress but I'll update this section with a proposal on
 In version <= 6 of react-virtualized, the `Grid` component pre-measures and caches sizes for all columns and rows. We can avoid that by estimating cell sizes for portions of the `Grid` that have not yet been rendered. This change should enable more performant implementation of just-in-time calculated sizes (see below).
 
 #### Support just-in-time calculated cell sizes
-Relates to issue [#149](https://github.com/bvaughn/react-virtualized/issues/149) and ongoing discussion in the Gitter channel. More information coming soon.
+Create a new HOC (`CellMeasurer`) that's capable of measuring a cell's width (given a fixed height) or height (given a fixed width). This component can be used to support dynamic row heights for `VirtualScroll` lists or dynamic column widths / row heights within a `Grid`.
