@@ -63,3 +63,25 @@ In version <= 6 of react-virtualized, the `Grid` component pre-measures and cach
 
 #### Support just-in-time calculated cell sizes
 Create a new HOC (`CellMeasurer`) that's capable of measuring a cell's width (given a fixed height) or height (given a fixed width). This component can be used to support dynamic row heights for `VirtualScroll` lists or dynamic column widths / row heights within a `Grid`.
+
+An example of how it is meant to be used is:
+```html
+<CellMeasurer
+  cellRenderer={cellRenderer}
+  columnCount={columnCount}
+  height={height}
+  rowCount={rowCount}
+>
+  {({ getColumnWidth }) => (
+    <Grid
+      columnCount={columnCount}
+      columnWidth={getColumnWidth}
+      height={height}
+      cellRenderer={cellRenderer}
+      rowCount={rowCount}
+      rowHeight={height}
+      width={width}
+    />
+  )}
+</CellMeasurer>
+```
