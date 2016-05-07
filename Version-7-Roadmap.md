@@ -58,6 +58,21 @@ This is still a work-in-progress but I'll update this section with a proposal on
 
 ## Backwards compatible changes
 
+#### Cells are cached while scrolling
+In the past, react-virtualized has not cached cells.
+This was done to avoid causing problems with cells that may change.
+If `Grid` renders a cached version- how will the changes be shown?
+However scrolling often causes the rapid creation of many cells.
+This is an unfortunate combination.
+
+As of version 7, `Grid` (and HOCs built on top of it such as `VirtualScroll` and `FlexTable`) will cache cells while a user is scrolling.
+Once scrolling has completed (after a short debounce timer) the cache will be cleared and the currently-visible range of cells will be refreshed.
+
+#### Cell renderers receive an `:isScrolling` parameter
+Related to the above change, cell renderers will now receive an additional parameter- `isScrolling`.
+This is a named parameter and so it can be ignored in many cases.
+However if a cell's contents are expensive to render, this parameter can enable conditional rendering of "lighter weight" content while a scroll is in progress.
+
 #### Defer cell measurement until necessary
 In version <= 6 of react-virtualized, the `Grid` component pre-measures and caches sizes for all columns and rows. We can avoid that by estimating cell sizes for portions of the `Grid` that have not yet been rendered. This change should enable more performant implementation of just-in-time calculated sizes (see below).
 
