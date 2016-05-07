@@ -68,7 +68,7 @@ This is an unfortunate combination.
 As of version 7, `Grid` (and HOCs built on top of it such as `VirtualScroll` and `FlexTable`) will cache cells while a user is scrolling.
 Once scrolling has completed (after a short debounce timer) the cache will be cleared and the currently-visible range of cells will be refreshed.
 
-#### Cell renderers receive an `:isScrolling` parameter
+#### Cell renderers receive an `isScrolling` parameter
 Related to the above change, cell renderers will now receive an additional parameter- `isScrolling`.
 This is a named parameter and so it can be ignored in many cases.
 However if a cell's contents are expensive to render, this parameter can enable conditional rendering of "lighter weight" content while a scroll is in progress.
