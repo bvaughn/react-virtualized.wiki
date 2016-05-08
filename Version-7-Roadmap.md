@@ -29,6 +29,8 @@ Named function arguments are often simpler and more future-proof than the more t
 Over time I've trended more towards using these (eg. `onSectionRendered`, `onScroll`, etc) but a few of the originals (those based on fixed-data-table) don't follow this pattern.
 This makes it harder to update them (eg. to add a new parameter) and it makes them more confusing to use (eg. which order do the params appear in? What if I only care about the first and last param?).
 
+Note that I also plan to methods that previously accepted only a single index parameter (eg. `cellRenderer`, `isRowLoaded`) because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
+
 Here's a list of the ones I intend to change:
 
 | Function | Old Name | New Name |
@@ -49,9 +51,6 @@ Here's a list of the ones I intend to change:
 | InfiniteLoader.isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
 | VirtualScroll.rowHeight | `(index: number): number` | `({ index: number }): number` |
 | VirtualScroll.rowRenderer | `(index: number): node` | `({ index: number, isScrolling: boolean }): node` |
-
-Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
-I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
 
 #### More flexible styles (theming)
 There's some ongoing discussion on issues like [#197](https://github.com/bvaughn/react-virtualized/issues/197) and [#204](https://github.com/bvaughn/react-virtualized/issues/204) regarding the limitations of react-virtualized's current approach to supporting custom styles.
