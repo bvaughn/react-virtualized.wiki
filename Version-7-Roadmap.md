@@ -19,6 +19,7 @@ Here's a list of the ones I intend to change:
 |:---|:---|:---|
 | ArrowKeyStepper , Grid | columnsCount | columnCount |
 | Grid | overscanColumnsCount | overscanColumnCount |
+| FlexColumn | cellClassName | className |
 | FlexTable, Grid, VirtualScroll | overscanRowsCount | overscanRowCount |
 | Collection, Grid | renderCell | cellRenderer |
 | Grid | renderCellRanges | cellRangeRenderer |
