@@ -52,9 +52,12 @@ Here's a list of the ones I intend to change:
 | VirtualScroll.rowHeight | `(index: number): number` | `({ index: number }): number` |
 | VirtualScroll.rowRenderer | `(index: number): node` | `({ index: number, isScrolling: boolean }): node` |
 
-#### More flexible styles (theming)
+#### ~~Theming support~~
 There's some ongoing discussion on issues like [#197](https://github.com/bvaughn/react-virtualized/issues/197) and [#204](https://github.com/bvaughn/react-virtualized/issues/204) regarding the limitations of react-virtualized's current approach to supporting custom styles.
 This is still a work-in-progress but I'll update this section with a proposal once a direction has been settled on.
+
+**Edit**: I have struck this feature from the release because it seems to controversial.
+I'm not convinced that it's better for all users as it makes certain common actions more verbose.
 
 ## Backwards compatible changes
 
