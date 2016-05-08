@@ -34,10 +34,10 @@ Here's a list of the ones I intend to change:
 | Function | Old Name | New Name |
 |:---|:---|:---|
 | Collection.onSectionRendered | `(indices: Array<number>): void` | `({ indices: Array<number> }): void` |
-| Collection.cellRenderer | `(index: number): node` | `({ index: number }): node` |
+| Collection.cellRenderer | `(index: number): node` | `({ index: number, isScrolling: boolean }): node` |
 | Collection.cellSizeAndPositionGetter | `(index: number): { height: number, width: number, x: number, y: number }` | `({ index: number }): { height: number, width: number, x: number, y: number }` |
 | FlexColumn.cellDataGetter | `(dataKey: string, rowData: any, columnData: any): any` | `({ columnData: any, dataKey: string, rowData: any }): any` |
-| FlexColumn.cellRenderer | `(cellData: any, dataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, columnData: any, dataKey: string, rowData: any, rowIndex: number }): node` |
+| FlexColumn.cellRenderer | `(cellData: any, dataKey: string, rowData: any, rowIndex: number, columnData: any): element` | `({ cellData: any, columnData: any, dataKey: string, isScrolling: boolean, rowData: any, rowIndex: number }): node` |
 | FlexTable.onHeaderClick | `(dataKey: string, columnData: any): void` | `({ dataKey: string, columnData: any }): void` |
 | FlexTable.onRowClick | `(rowIndex: number): void` | `({ index: number }): void` |
 | FlexTable.rowClassName | `(rowIndex: number): string` | `({ index: number }): string` |
@@ -48,7 +48,7 @@ Here's a list of the ones I intend to change:
 | Grid.rowHeight | `(index: number): number` | `({ index: number }): number` |
 | InfiniteLoader.isRowLoaded | `(index: number): boolean` | `({ index: number }): boolean` |
 | VirtualScroll.rowHeight | `(index: number): number` | `({ index: number }): number` |
-| VirtualScroll.rowRenderer | `(index: number): node` | `({ index: number }): node` |
+| VirtualScroll.rowRenderer | `(index: number): node` | `({ index: number, isScrolling: boolean }): node` |
 
 Note that I'm on the fence about changing a few of the methods that accept only a single index parameter (eg. `cellRenderer`, `isRowLoaded`).
 I'm leaning towards changing them anyway though because it would be more consistent _and_ it would allow me to potentially pass other useful information to those methods in the future without requiring a major release.
