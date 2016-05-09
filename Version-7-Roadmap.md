@@ -1,4 +1,4 @@
-[![Circle CI badge](https://img.shields.io/circleci/project/bvaughn/react-virtualized/version-7.svg?style=flat)](https://circleci.com/gh/bvaughn/react-virtualized/tree/version-7)
+[![Status: Released](https://img.shields.io/badge/status-released-green.svg)](https://github.com/bvaughn/react-virtualized/blob/master/CHANGELOG.md#700)
 
 This describes my plans for react-virtualized version 7 (currently in progress as PR [#206](/bvaughn/react-virtualized/pull/206)).
 I welcome input from the community so please feel free to comment on the PR if you think certain features should (or should not) be included in the next upcoming major release.
