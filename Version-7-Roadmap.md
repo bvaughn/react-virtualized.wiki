@@ -9,7 +9,7 @@ I haven't written codemods before though and I would welcome submissions from an
 
 ## Backwards incompatible changes
 
-#### Clean up property names ([codemod](https://github.com/bvaughn/react-virtualized/blob/version-7/codemods/rename-properties.js))
+#### Clean up property names ([codemod](https://github.com/bvaughn/react-virtualized/blob/master/codemods/6-to-7/rename-properties.js))
 
 This project started as a drop-in replacement for fixed-data-table so I mimicked their property names.
 I find a few of them awkward though so I plan to clean them up in the next release.
